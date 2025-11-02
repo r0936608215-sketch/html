@@ -1,0 +1,19 @@
+<html>
+    <head>
+        <title>Javascript</title>
+        <!-- 建議：加入 <meta charset="utf-8"> 支援中文 -->
+    </head>
+    <body>
+        Hello 
+        <!-- <script> 嵌入 JavaScript 程式碼 -->
+        <script>
+            // 使用 document.writeln 動態寫入內容
+            document.writeln("!!Javascript!!");
+        </script>
+        world!
+        <script>
+            // 彈出警示視窗
+            alert("Hi, Javascript!!");
+        </script>
+    </body>
+</html>

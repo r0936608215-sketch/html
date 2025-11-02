@@ -1,0 +1,14 @@
+<html>
+    <head><title>預定格式</title></head>
+    <body>
+        <!-- <pre> 保留原始格式（包含空格、換行），適合顯示程式碼 -->
+        <pre>
+        class Hello{
+            static void main(){
+                console.writeline("Hello, world");
+            }
+        }
+        </pre>
+        <!-- 注意：這是 C# 語法，但 console.writeline 應為 WriteLine（大小寫） -->
+    </body>
+</html>

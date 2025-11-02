@@ -1,0 +1,13 @@
+<html>
+    <head><title>超連結</title></head>
+    <body>
+        <!-- <a href="網址">文字</a>：建立超連結 -->
+        <a href="http://www.google.com">google</a>
+        <br> <!-- 換行 -->
+       <!-- 圖片超連結：點圖片跳轉到指定頁面 -->
+       <a href="https://github.com/shhuangmust/html/blob/112-1/11.%E5%9C%96%E7%89%87.html">
+           <img src="https://github.com/shhuangmust/html/blob/112-1/dog.jpg?raw=true" alt="點我看圖片頁面">
+       </a>
+       <!-- 建議：圖片加上 width 或 height 避免跳動 -->
+     </body>
+</html>

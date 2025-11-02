@@ -1,0 +1,9 @@
+<html>
+    <head><title>圖片</title></head>
+    <body>
+        <!-- <img> 插入圖片 -->
+        <!-- src: 圖片網址；建議加入 alt 屬性提升無障礙 -->
+        <img src="https://github.com/shhuangmust/html/blob/112-1/dog.jpg?raw=true" alt="可愛的小狗">
+        <!-- alt 文字：圖片無法載入時顯示，也有利 SEO 與螢幕閱讀器 -->
+    </body>
+</html>

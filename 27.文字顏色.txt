@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+  <head>
+    <title>文字顏色</title>
+    <meta charset="utf-8">
+    <style>
+      /* 注意：CSS 屬性名稱大小寫不敏感，但建議小寫 */
+      h1 { color: red; }                            <!-- 關鍵字顏色 -->
+      h2 { color: #99BBFF; }                        <!-- 16進位，修正：雙 ## → # -->
+      h3 { color: rgb(255, 0, 255); }               <!-- RGB 數值：紫色 -->
+      /* 其他寫法補充：
+         h4 { color: rgba(255, 0, 255, 0.5); }    半透明
+         h5 { color: hsl(300, 100%, 50%); }      HSL 色相模型
+      */
+    </style>
+  </head>
+  <body>
+    <h1>文字顏色</h1>     <!-- 紅色 -->
+    <h2>文字顏色</h2>     <!-- 淺藍色 #99BBFF -->
+    <h3>文字顏色</h3>     <!-- 紫色 -->
+  </body>
+</html>

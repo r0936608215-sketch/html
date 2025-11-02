@@ -1,0 +1,20 @@
+<html>
+    <head>
+        <title>css</title>
+        <!-- external(外部) css：連結外部樣式檔 -->
+        <link rel="stylesheet" href="https://rawcdn.githack.com/shhuangmust/html/fc0253b382011528e5bcc69e74425c6d03f1adc3/import.css">
+        <!-- internal(內部) css：寫在 <style> 內，僅本頁有效 -->
+        <style>
+            h2 {color:green;} 
+            /* 選擇器 h2，所有 <h2> 標籤文字變綠色 */
+        </style>
+    </head>
+    <body>
+        <!-- inline(行內) css：直接寫在 style 屬性，優先級最高 -->
+        <h1 style="color:red;">
+            這是甚麼顏色 <!--inline(行內) css-->
+        </h1>
+        <h2>這是甚麼顏色</h2> <!-- 綠色（內部 CSS） -->
+        <h3>這是甚麼顏色</h3> <!-- 預設黑色（無樣式） -->
+    </body>
+</html>

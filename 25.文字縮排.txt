@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="zh-TW"> <!-- 建議改為 zh-TW 支援中文 -->
+    <head>
+        <meta charset="utf-8" />
+        <title>文字縮排</title>
+        <style>
+            /* text-indent: 首行縮排 */
+            #p1 {text-indent: 3em}           <!-- 正值：首行向右縮排 3 個字元寬 -->
+            #p2 {
+                text-indent: -3em;           <!-- 負值：首行向左凸出 -->
+                margin-left: 3em             <!-- 整體段落向右推 3em，避免文字被遮住 -->
+            }
+           

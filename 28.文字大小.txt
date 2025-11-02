@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+  <head>
+    <title>文字大小</title>
+    <meta charset="utf-8"> <!-- 補上，防止中文亂碼 -->
+    <style>
+      .f1 { font-size: large; }     /* 關鍵字大小（相對於父元素） */
+      .f2 { font-size: 20px; }      /* 絕對單位：固定像素 */
+      .f3 { font-size: 2em; }       /* 相對單位：父元素字體的 2 倍 */
+    </style>
+  </head>
+  <body>
+    <p>原始大小</p>
+    <p class="f1">關鍵字</p>        <!-- large ≈ 1.5em -->
+    <p class="f2">絕對單位</p>       <!-- 固定 20px -->
+    <p class="f3">相對單位</p>       <!-- 若父元素是 16px → 顯示 32px -->
+  </body>
+</html>

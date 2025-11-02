@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+    <head>
+        <meta charset="utf-8" />
+        <title>字體範例</title>
+    </head>
+    <body>
+        <!-- font-family：設定字體，支援多備援 -->
+        <p style="font-family: serif">This is serif text in a paragraph</p>
+        <p style="font-family: sans-serif">This is sans-serif text in a paragraph</p>
+        <p style="font-family: Arial">This is arial text in a paragraph</p>
+        <p style="font-family: Times New Roman">This is times new roman text in a paragraph</p>
+        <p style="font-family: fantasy">This is fantacy text in a paragraph</p>
+        <p style="font-family: 細明體">這是細明體文字展演</p>
+        <p style="font-family: 標楷體">這是標楷體文字展演</p>
+        <p style="font-family: 微軟正黑體">這是微軟正黑體文字展演</p>
+        <!-- 建議：中文字體可寫成 "Microsoft JhengHei", "細明體" 為舊稱 -->
+    </body>
+</html>

@@ -1,0 +1,12 @@
+<html>
+    <head>
+        <!-- 網頁標題，顯示在瀏覽器標籤上 -->
+        <title>My First HTML</title>
+        <!-- 設定字元編碼為 UTF-8，正確顯示中文 -->
+        <meta charset=utf8>  <!-- 建議改為 charset="utf-8" -->
+    </head>
+    <body>
+        <!-- 網頁主要內容，顯示在畫面中 -->
+        我的第一個網頁
+    </body>
+</html>

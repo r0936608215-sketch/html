@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <title>文字大小寫轉換</title>
+        <style>
+            h1 {
+                color: #1a7aef;              /* 文字顏色 */
+                background-color: #ff6a00;   /* 背景色 */
+                box-shadow: 2px 2px 3px red; /* 陰影：x偏移 y偏移 模糊 顏色 */
+                text-transform: uppercase    /* 全部大寫 */
+            }
+            h2 {text-transform: lowercase}   /* 全部小寫 */
+            h3 {text-transform: capitalize}  /* 每個單字首字母大寫 */
+        </style>
+    </head>
+    <body>
+        <h1>This is some text in a paragraph.</h1> <!-- 全大寫 + 橘底藍字 + 紅影 -->
+        <h2>This is some text in a paragraph.</h2> <!-- 全小寫 -->
+        <h3>This is some text in a paragraph.</h3> <!-- 單字首字大寫 -->
+    </body>
+</html>

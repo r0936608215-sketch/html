@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <title>我的一頁式網站</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>我的個人網站</h1>
+    <select onchange="location = this.value;">
+        <option value="#">快速導覽</option>
+        <option value="#about">關於我</option>
+        <option value="#gallery">圖片輪播</option>
+        <option value="#info">相關資訊</option>
+    </select>
+</header>
+
+<section id="about">
+    <h2>關於我</h2>
+    <p>這是一個使用 HTML 與 CSS 製作的一頁式網站，作為期末作業。</p>
+</section>
+
+<section id="gallery">
+    <h2>圖片輪播</h2>
+    <div class="slider">
+        <img src="images/1.jpg">
+        <img src="images/2.jpg">
+        <img src="images/3.jpg">
+    </div>
+</section>
+
+<section id="info">
+    <h2>相關資訊</h2>
+    <ul>
+        <li>課程：網頁程式設計</li>
+        <li>技術：HTML、CSS</li>
+        <li>用途：期末作業</li>
+    </ul>
+</section>
+
+<footer>
+    <p>© 2025 我的網站</p>
+</footer>
+
+</body>
+</html>
